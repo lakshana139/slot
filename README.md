@@ -27,7 +27,7 @@ Add your course schedule using ```<td>``` tag.
 Execute the program using runserver command.
 
 ## PROGRAM
-'''
+```
 lakshu.html
 <html>
     <head >
@@ -133,7 +133,7 @@ lakshu.html
 </html>
 
 
-'''
+```
 
 
 ## OUTPUT
